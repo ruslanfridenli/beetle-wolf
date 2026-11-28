@@ -4,3 +4,4 @@
 - patch 3 — beetle wolf — crypto ledger
 - patch 4 — beetle wolf — crypto ledger
 - patch 5 — beetle wolf — crypto ledger
+- patch 6 — beetle wolf — crypto ledger
